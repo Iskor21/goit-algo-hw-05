@@ -1,7 +1,3 @@
-Ira,1215
-Ira,1213
-Ira,1212
-Ira,1212
-Ira,1212
+Ira,999
 Iryna,12
-Rost,1406
+Rost,9999999

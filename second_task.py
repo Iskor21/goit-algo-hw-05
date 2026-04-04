@@ -1,12 +1,16 @@
 from typing import Callable
+from collections import deque
 
 def sum_profit(text: str, func: Callable):
     return sum(func(text))
 
 def generator_numbers(text: str):
-    for word in text.split(): # перебираємо усі слова у рядку
+    word = deque(text.split())
+    word.popleft() # видалення першого та останнього елементу черги
+    word.pop()
+    for word in word:
         try:
-            yield float(word) # знаходимо числа у рядку перетворюючи слово у десяткове число
+            yield float(word)  # знаходимо числа у рядку перетворюючи слово у десяткове число
         except ValueError:
             continue
     return generator_numbers
